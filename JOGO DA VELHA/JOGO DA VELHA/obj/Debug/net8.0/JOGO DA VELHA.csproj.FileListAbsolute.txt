@@ -1,0 +1,14 @@
+C:\Users\maria59303686\Documents\SENAC 3.0\PROJETO\JOGO DA VELHA\JOGO DA VELHA\bin\Debug\net8.0\JOGO DA VELHA.exe
+C:\Users\maria59303686\Documents\SENAC 3.0\PROJETO\JOGO DA VELHA\JOGO DA VELHA\bin\Debug\net8.0\JOGO DA VELHA.deps.json
+C:\Users\maria59303686\Documents\SENAC 3.0\PROJETO\JOGO DA VELHA\JOGO DA VELHA\bin\Debug\net8.0\JOGO DA VELHA.runtimeconfig.json
+C:\Users\maria59303686\Documents\SENAC 3.0\PROJETO\JOGO DA VELHA\JOGO DA VELHA\bin\Debug\net8.0\JOGO DA VELHA.dll
+C:\Users\maria59303686\Documents\SENAC 3.0\PROJETO\JOGO DA VELHA\JOGO DA VELHA\bin\Debug\net8.0\JOGO DA VELHA.pdb
+C:\Users\maria59303686\Documents\SENAC 3.0\PROJETO\JOGO DA VELHA\JOGO DA VELHA\obj\Debug\net8.0\JOGO DA VELHA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maria59303686\Documents\SENAC 3.0\PROJETO\JOGO DA VELHA\JOGO DA VELHA\obj\Debug\net8.0\JOGO DA VELHA.AssemblyInfoInputs.cache
+C:\Users\maria59303686\Documents\SENAC 3.0\PROJETO\JOGO DA VELHA\JOGO DA VELHA\obj\Debug\net8.0\JOGO DA VELHA.AssemblyInfo.cs
+C:\Users\maria59303686\Documents\SENAC 3.0\PROJETO\JOGO DA VELHA\JOGO DA VELHA\obj\Debug\net8.0\JOGO DA VELHA.csproj.CoreCompileInputs.cache
+C:\Users\maria59303686\Documents\SENAC 3.0\PROJETO\JOGO DA VELHA\JOGO DA VELHA\obj\Debug\net8.0\JOGO DA VELHA.dll
+C:\Users\maria59303686\Documents\SENAC 3.0\PROJETO\JOGO DA VELHA\JOGO DA VELHA\obj\Debug\net8.0\refint\JOGO DA VELHA.dll
+C:\Users\maria59303686\Documents\SENAC 3.0\PROJETO\JOGO DA VELHA\JOGO DA VELHA\obj\Debug\net8.0\JOGO DA VELHA.pdb
+C:\Users\maria59303686\Documents\SENAC 3.0\PROJETO\JOGO DA VELHA\JOGO DA VELHA\obj\Debug\net8.0\JOGO DA VELHA.genruntimeconfig.cache
+C:\Users\maria59303686\Documents\SENAC 3.0\PROJETO\JOGO DA VELHA\JOGO DA VELHA\obj\Debug\net8.0\ref\JOGO DA VELHA.dll
